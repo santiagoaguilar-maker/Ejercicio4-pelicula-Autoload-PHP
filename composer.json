@@ -1,0 +1,15 @@
+{
+    "name": "sap31/ejercicio4-pelicula-autoload-php",
+    "autoload": {
+        "psr-4": {
+            "Sap31\\Ejercicio4PeliculaAutoloadPhp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Santiago",
+            "email": "santiagopaloaguilar@gmail.com"
+        }
+    ],
+    "require": {}
+}
